@@ -1,0 +1,212 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  background-color: #181818;
+  color: #eeeeee;
+  width: 320px;
+  user-select: none;
+}
+
+.popup-container {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+/* Header */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #2b2b2b;
+  padding-bottom: 10px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.logo .icon {
+  font-size: 20px;
+}
+
+.logo .title {
+  font-size: 15px;
+  font-weight: 700;
+  color: #ffffff;
+  letter-spacing: -0.3px;
+}
+
+.version {
+  font-size: 11px;
+  color: #888888;
+}
+
+/* Server Status Card */
+.server-status-card {
+  background-color: #242424;
+  border-radius: 8px;
+  padding: 10px 12px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border: 1px solid #333333;
+}
+
+.status-indicator {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: #888888;
+  flex-shrink: 0;
+  transition: background-color 0.3s ease;
+}
+
+.status-indicator.online {
+  background-color: #00e676;
+  box-shadow: 0 0 8px rgba(0, 230, 118, 0.5);
+}
+
+.status-indicator.offline {
+  background-color: #ff9100;
+}
+
+.status-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.status-title {
+  font-size: 12px;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.status-subtitle {
+  font-size: 11px;
+  color: #888888;
+}
+
+/* Section */
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.section-title {
+  font-size: 12px;
+  font-weight: 600;
+  color: #aaaaaa;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* Form Controls */
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.form-group label {
+  font-size: 12px;
+  font-weight: 500;
+  color: #dddddd;
+}
+
+select {
+  background-color: #282828;
+  color: #ffffff;
+  border: 1px solid #3f3f3f;
+  border-radius: 6px;
+  padding: 7px 10px;
+  font-size: 12px;
+  outline: none;
+  cursor: pointer;
+  transition: border-color 0.2s;
+}
+
+select:focus {
+  border-color: #ff0033;
+}
+
+.checkbox-group {
+  margin-top: 4px;
+}
+
+.checkbox-group label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.checkbox-group input[type="checkbox"] {
+  accent-color: #ff0033;
+  width: 14px;
+  height: 14px;
+}
+
+.hint {
+  font-size: 10px;
+  color: #888888;
+  line-height: 1.3;
+}
+
+/* Save Button */
+.btn-wrap {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 4px;
+}
+
+.save-btn {
+  flex: 1;
+  background: linear-gradient(135deg, #ff0033 0%, #cc0000 100%);
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 14px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(255, 0, 51, 0.3);
+  transition: all 0.2s;
+}
+
+.save-btn:hover {
+  background: linear-gradient(135deg, #ff1a4a 0%, #e60000 100%);
+  transform: translateY(-1px);
+}
+
+.saved-msg {
+  font-size: 11px;
+  color: #00e676;
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+
+.saved-msg.show {
+  opacity: 1;
+}
+
+/* Footer */
+.footer {
+  border-top: 1px solid #2b2b2b;
+  padding-top: 8px;
+  font-size: 10px;
+  color: #777777;
+  text-align: center;
+  line-height: 1.4;
+}

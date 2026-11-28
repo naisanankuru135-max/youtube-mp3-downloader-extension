@@ -1,0 +1,21 @@
+# OS / Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+
+# Secrets / Environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.keystore
+*.jks
+
+# Packages / Build / Python / Node
+*.zip
+*.crx
+node_modules/
+__pycache__/
+.venv/
